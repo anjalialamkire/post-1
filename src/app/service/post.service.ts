@@ -62,10 +62,9 @@ export class PostService {
   }
 
   updatePost(updatePost :Ipost){
-    let UPDATE_URL :string = `${this.BASE_URL}/posts/${updatePost.UserId}.json`
+    let UPDATE_URL :string = `${this.BASE_URL}/posts/${updatePost.id}.json`
     return this._httpClient.patch<Ipost>(UPDATE_URL,updatePost)
   }
-
 
 
   removePost(id : string){

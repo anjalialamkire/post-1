@@ -25,7 +25,7 @@ postArr : Array<Ipost> = []
   getUpdatePost(){
     this._postService.updatePostObs$
     .subscribe(post =>{
-      let getIndex = this.postArr.findIndex(p => p.UserId === post.UserId)
+      let getIndex = this.postArr.findIndex(p => p.id === post.id)
       this.postArr[getIndex]= post
     })
   }
